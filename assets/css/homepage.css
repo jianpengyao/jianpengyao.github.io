@@ -208,10 +208,11 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   padding: 10px 0;
 }
 .exp__logo {
-  width: 76px;
-  height: 40px;
+  justify-self: center;      /* same center line as the chips above */
+  width: 100px;
+  height: 48px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
   background: var(--logo-bg);
   border-radius: 6px;
   padding: var(--logo-pad);
@@ -268,8 +269,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .pub { grid-template-columns: 1fr; gap: 6px; }
   .pub__badge { justify-self: start; }
 
-  .exp__item { grid-template-columns: 56px 1fr; column-gap: 18px; row-gap: 0; }
-  .exp__logo { width: 56px; height: 32px; }
+  .exp__item { grid-template-columns: 76px 1fr; column-gap: 12px; row-gap: 0; }   /* same column as the news chips */
+  .exp__logo { width: 76px; height: 36px; }
   .exp__body { align-self: center; }
   .exp__dates { grid-column: 2; margin-top: 2px; align-self: start; }
 }
