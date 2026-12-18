@@ -1,0 +1,134 @@
+<!doctype html>
+{% include base_path %}
+{% assign author = site.author %}
+<html lang="{{ site.locale | slice: 0,2 | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ base_path }}/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ base_path }}/images/favicon-16x16.png">
+  <link rel="shortcut icon" href="{{ base_path }}/images/favicon.ico">
+  <link rel="stylesheet" href="{{ base_path }}/assets/css/homepage.css">
+  {% include analytics.html %}
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="wrap topnav__inner">
+    <a class="topnav__name" href="#top">{{ author.name }}</a>
+    <div class="topnav__links">
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#talks">Talks</a>
+      <a href="#teaching">Teaching</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <header class="hero">
+    <img class="hero__photo" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}">
+    <div class="hero__text">
+      <h1 class="hero__name">{{ author.name }}</h1>
+      <p class="hero__title">Ph.D. Candidate · {{ author.employer }}</p>
+      <div class="hero__bio">{{ content }}</div>
+      <p class="hero__links">
+        {% if author.email %}<a href="mailto:{{ author.email }}">Email</a>{% endif %}
+        {% if author.googlescholar %}<a href="{{ author.googlescholar }}">Google Scholar</a>{% endif %}
+        {% if author.github %}<a href="https://github.com/{{ author.github }}">GitHub</a>{% endif %}
+        {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}">LinkedIn</a>{% endif %}
+      </p>
+    </div>
+  </header>
+
+  <section id="news">
+    <h2>News</h2>
+    {% assign news_shown = 6 %}
+    <ul class="news">
+      {% for item in site.data.news limit: news_shown %}
+      <li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text }}</span></li>
+      {% endfor %}
+    </ul>
+    {% if site.data.news.size > news_shown %}
+    <details class="more">
+      <summary>Earlier news</summary>
+      <ul class="news">
+        {% for item in site.data.news offset: news_shown %}
+        <li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text }}</span></li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="note">* equal contribution</p>
+    <ol class="pubs">
+      {% assign pubs = site.publications | sort: "date" | reverse %}
+      {% for pub in pubs %}
+      <li class="pub">
+        <div class="pub__badge pub__badge--{{ pub.category }}">{{ pub.venue_short }}</div>
+        <div class="pub__body">
+          <a class="pub__title" href="{{ pub.paperurl }}">{{ pub.title }}</a>
+          <div class="pub__authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+          <div class="pub__venue">{{ pub.venue }}</div>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="exp">
+      {% for e in site.data.experience %}
+      <li class="exp__item">
+        <img class="exp__logo" src="{{ e.logo | relative_url }}" alt="">
+        <div class="exp__body">
+          <div class="exp__org">{{ e.org }}</div>
+          <div class="exp__role">{{ e.role }}</div>
+        </div>
+        <div class="exp__dates">{{ e.dates }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section id="talks">
+    <h2>Talks</h2>
+    <ul class="plain">
+      {% assign talks = site.talks | sort: "date" | reverse %}
+      {% for t in talks %}
+      <li>
+        <div class="plain__title">{{ t.title }}</div>
+        <div class="plain__meta">{{ t.venue }}{% if t.location %}, {{ t.location }}{% endif %} · {{ t.date | date: "%b %Y" }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <ul class="plain">
+      {% assign teaching = site.teaching | sort: "date" | reverse %}
+      {% for t in teaching %}
+      <li>
+        <div class="plain__title">{{ t.title }}</div>
+        <div class="plain__meta">{{ t.venue }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <div class="footer">© {{ site.time | date: '%Y' }} {{ author.name }} · Last updated {{ site.time | date: '%b %Y' }}</div>
+</footer>
+
+</body>
+</html>

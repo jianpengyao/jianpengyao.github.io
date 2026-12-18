@@ -1,0 +1,25 @@
+# Shown in the Experience section of the home page, top to bottom.
+- org: "University of California, Riverside"
+  role: "Graduate Research Assistant"
+  dates: "2024.03 – Present"
+  logo: /images/logos/ucr_logo.svg
+
+- org: "Google LLC"
+  role: "Student Researcher"
+  dates: "2026.06 – 2026.09"
+  logo: /images/logos/google_logo.png
+
+- org: "King Abdullah University of Science and Technology"
+  role: "Research Intern (Remote)"
+  dates: "2023.06 – 2023.09"
+  logo: /images/logos/kaust_logo.png
+
+- org: "Cowarobot Co., Ltd."
+  role: "Algorithm Engineer"
+  dates: "2022.06 – 2023.06"
+  logo: /images/logos/cowarobot.png
+
+- org: "Huazhong University of Science and Technology"
+  role: "Graduate Research Assistant"
+  dates: "2019.09 – 2022.06"
+  logo: /images/logos/hust_logo.svg

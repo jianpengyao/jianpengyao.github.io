@@ -1,0 +1,232 @@
+/* Single-page home layout (_layouts/homepage.html) */
+
+:root {
+  --bg: #ffffff;
+  --bg-nav: rgba(255, 255, 255, 0.86);
+  --text: #1f2328;
+  --muted: #57606a;
+  --faint: #8c959f;
+  --line: #e7e9ec;
+  --accent: #1f5fbf;
+  --accent-tint: #eaf1fb;
+  --journal: #1a7f4b;
+  --journal-tint: #e7f5ee;
+  --workshop: #8a5a00;
+  --workshop-tint: #fbf3e2;
+  --highlight: #c2410c;
+  --logo-bg: transparent;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --bg-nav: rgba(15, 17, 21, 0.86);
+    --text: #e6e8eb;
+    --muted: #a3abb5;
+    --faint: #7a838e;
+    --line: #262b33;
+    --accent: #7aa9ff;
+    --accent-tint: #1a2638;
+    --journal: #5fd39a;
+    --journal-tint: #15291f;
+    --workshop: #e7b65a;
+    --workshop-tint: #2b2414;
+    --highlight: #fb923c;
+    --logo-bg: #ffffff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- top nav ---------- */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg-nav);
+  backdrop-filter: saturate(180%) blur(10px);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.topnav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+.topnav__name { color: var(--text); font-weight: 650; }
+.topnav__links { display: flex; gap: 22px; font-size: 0.95rem; }
+.topnav__links a { color: var(--muted); }
+.topnav__links a:hover { color: var(--text); text-decoration: none; }
+
+/* ---------- hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 168px 1fr;
+  gap: 36px;
+  align-items: center;
+  margin: 52px 0 8px;
+}
+.hero__photo {
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.hero__name {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.hero__title { margin: 4px 0 12px; color: var(--muted); }
+.hero__bio p { margin: 0; }
+.hero__links { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 500; }
+
+/* ---------- sections ---------- */
+section { scroll-margin-top: 72px; }
+
+h2 {
+  margin: 52px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.3rem;
+  font-weight: 650;
+  letter-spacing: -0.005em;
+}
+
+ul, ol { list-style: none; margin: 0; padding: 0; }
+
+.note { margin: -6px 0 4px; color: var(--faint); font-size: 0.85rem; }
+
+/* ---------- news ---------- */
+.news li {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 12px;
+  padding: 4px 0;
+}
+.news__date { color: var(--faint); font-variant-numeric: tabular-nums; }
+
+.more { margin-top: 4px; }
+.more summary {
+  display: inline-block;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 4px 0;
+  list-style: none;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: "▸ "; }
+.more[open] summary::before { content: "▾ "; }
+
+/* ---------- publications ---------- */
+.pub {
+  display: grid;
+  grid-template-columns: 124px 1fr;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.pub:last-child { border-bottom: 0; }
+
+.pub__badge {
+  align-self: start;
+  margin-top: 2px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--accent-tint);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.4;
+  text-align: center;
+}
+.pub__badge--journals { background: var(--journal-tint); color: var(--journal); }
+.pub__badge--workshops { background: var(--workshop-tint); color: var(--workshop); }
+
+.pub__title { display: block; color: var(--text); font-weight: 650; line-height: 1.4; }
+.pub__title:hover { color: var(--accent); }
+.pub__authors { margin-top: 4px; color: var(--muted); font-size: 0.95rem; }
+.pub__authors strong { color: var(--text); font-weight: 650; }
+.pub__venue { margin-top: 2px; color: var(--muted); font-size: 0.92rem; font-style: italic; }
+.pub__venue strong { font-style: normal; color: var(--highlight); font-weight: 600; }
+
+/* ---------- experience ---------- */
+.exp__item {
+  display: grid;
+  grid-template-columns: 76px 1fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 10px 0;
+}
+.exp__logo {
+  width: 76px;
+  height: 40px;
+  object-fit: contain;
+  background: var(--logo-bg);
+  border-radius: 6px;
+  padding: 2px;
+}
+.exp__org { font-weight: 600; }
+.exp__role { color: var(--muted); font-size: 0.95rem; }
+.exp__dates { color: var(--faint); font-size: 0.9rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* ---------- talks / teaching ---------- */
+.plain li { padding: 7px 0; }
+.plain__title { font-weight: 550; }
+.plain__meta { color: var(--muted); font-size: 0.92rem; }
+
+/* ---------- footer ---------- */
+.footer {
+  margin-top: 64px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--line);
+  color: var(--faint);
+  font-size: 0.85rem;
+}
+
+/* ---------- small screens ---------- */
+@media (max-width: 640px) {
+  .topnav__name { display: none; }
+  .topnav__inner { justify-content: center; }
+  .topnav__links { gap: 16px; font-size: 0.9rem; }
+
+  .hero { grid-template-columns: 1fr; gap: 18px; margin-top: 32px; text-align: center; justify-items: center; }
+  .hero__photo { width: 128px; height: 128px; }
+  .hero__bio { text-align: left; }
+  .hero__links { justify-content: center; }
+
+  .news li { grid-template-columns: 64px 1fr; gap: 10px; }
+
+  .pub { grid-template-columns: 1fr; gap: 6px; }
+  .pub__badge { justify-self: start; }
+
+  .exp__item { grid-template-columns: 56px 1fr; }
+  .exp__logo { width: 56px; height: 32px; }
+  .exp__dates { grid-column: 2; margin-top: -8px; }
+}
