@@ -3,9 +3,9 @@
 :root {
   --bg: #ffffff;
   --bg-nav: rgba(255, 255, 255, 0.86);
-  --text: #1f2328;
-  --muted: #57606a;
-  --faint: #6e7781;          /* 4.55:1 on white (WCAG AA) */
+  --text: #111111;
+  --muted: #3f4650;          /* secondary text (authors, venues, roles) */
+  --faint: #59616b;          /* dates, notes: 6.3:1 on white */
   --line: #e7e9ec;
   --accent: #1f5fbf;
   --accent-tint: #eaf1fb;
