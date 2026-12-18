@@ -27,12 +27,12 @@
   </div>
 </nav>
 
-<main class="wrap" id="top">
+<main class="wrap">
 
   <header class="hero">
     <div class="hero__text">
       <h1 class="hero__name">{{ author.name }}</h1>
-      <p class="hero__title">Ph.D. Candidate · {{ author.employer }}</p>
+      <p class="hero__title">Ph.D. Candidate<span class="hero__sep"> · </span><span class="hero__org">{{ author.employer }}</span></p>
       <div class="hero__bio">{{ content }}</div>
       <p class="hero__links">
         {% if author.email %}<a href="mailto:{{ author.email }}">Email</a>{% endif %}
@@ -41,7 +41,8 @@
         {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}">LinkedIn</a>{% endif %}
       </p>
     </div>
-    <img class="hero__photo" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}">
+    {% assign hero_photo = author.avatar_small | default: author.avatar %}
+    <img class="hero__photo" src="{{ hero_photo | prepend: '/images/' | relative_url }}" width="168" height="168" alt="">
   </header>
 
   <section id="news">
@@ -87,7 +88,7 @@
     <ul class="exp">
       {% for e in site.data.experience %}
       <li class="exp__item">
-        <img class="exp__logo" src="{{ e.logo | relative_url }}" alt="">
+        <img class="exp__logo" src="{{ e.logo | relative_url }}" width="76" height="40" loading="lazy" decoding="async" alt="">
         <div class="exp__body">
           <div class="exp__org">{{ e.org }}</div>
           <div class="exp__role">{{ e.role }}</div>
@@ -104,8 +105,11 @@
       {% assign talks = site.talks | sort: "date" | reverse %}
       {% for t in talks %}
       <li>
-        <div class="plain__title">{{ t.title }}</div>
-        <div class="plain__meta">{{ t.venue }}{% if t.location %}, {{ t.location }}{% endif %} · {{ t.date | date: "%b %Y" }}</div>
+        <span class="plain__date">{{ t.date | date: "%Y.%m" }}</span>
+        <div>
+          <div class="plain__title">{{ t.title }}</div>
+          <div class="plain__meta">{{ t.venue }}{% if t.location %}, {{ t.location }}{% endif %}</div>
+        </div>
       </li>
       {% endfor %}
     </ul>
@@ -117,8 +121,11 @@
       {% assign teaching = site.teaching | sort: "date" | reverse %}
       {% for t in teaching %}
       <li>
-        <div class="plain__title">{{ t.title }}</div>
-        <div class="plain__meta">{{ t.venue }}</div>
+        <span class="plain__date">{{ t.date | date: "%Y.%m" }}</span>
+        <div>
+          <div class="plain__title">{{ t.title }}</div>
+          <div class="plain__meta">{{ t.venue }}</div>
+        </div>
       </li>
       {% endfor %}
     </ul>

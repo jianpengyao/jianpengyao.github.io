@@ -22,6 +22,7 @@ repository               : "jianpengyao/jianpengyao.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
+  avatar_small     : "profile_336.jpg"  # smaller copy used by the home page hero
   name             : "Jianpeng Yao"
   pronouns         : # example: "she/her"  
   bio              : "PhD candidate in Robotics at UC Riverside."
