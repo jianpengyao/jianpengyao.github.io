@@ -2,6 +2,15 @@
   text: 'I developed <a href="https://github.com/jianpengyao/xylocopa">Xylocopa</a>, a visual orchestrator for coding agents.'
   pinned: true
 
+- date: "2026.12"
+  text: 'I passed my qualifying exam and became a Ph.D. candidate!'
+
+- date: "2026.12"
+  text: '<a href="https://openreview.net/forum?id=r5xM0GQW4G">One paper</a> is accepted by ICLR 2027.'
+
+- date: "2026.09"
+  text: '<a href="https://openreview.net/forum?id=da5VPQA7G7">One paper</a> is accepted by CoRL 2026.'
+
 - date: "2026.06"
   text: '<a href="https://nav-ps-balance.github.io/">One paper</a> is accepted by IROS 2026.'
 
