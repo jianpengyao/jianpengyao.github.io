@@ -3,11 +3,11 @@
 :root {
   --bg: #ffffff;
   --bg-nav: rgba(255, 255, 255, 0.86);
-  --text: #000000;
-  --muted: #000000;          /* no gray text: hierarchy comes from weight, size, italics */
-  --faint: #000000;
+  --text: #1f2328;
+  --muted: #57606a;
+  --faint: #6e7781;          /* 4.55:1 on white (WCAG AA) */
   --line: #e7e9ec;
-  --accent: #1a5fc8;
+  --accent: #1f5fbf;
   --accent-tint: #eaf1fb;
   --journal: #177245;
   --journal-tint: #e7f5ee;
@@ -56,7 +56,7 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -124,9 +124,9 @@ h2 {
   margin: var(--section-gap) 0 20px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--line);
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   line-height: 1.3;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.005em;
 }
 
@@ -142,15 +142,20 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 /* ---------- chips: the left label column of every list ---------- */
 .chip {
   align-self: start;
-  justify-self: start;
-  margin-top: 1px;            /* label baseline ~= first text line baseline */
-  font-size: 0.9rem;
-  font-weight: 700;
-  line-height: 1.5;
-  color: var(--text);
+  margin-top: 2px;            /* chip baseline == first text line baseline */
+  padding: 3px 6px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
   white-space: normal;
 }
-.chip--date { font-variant-numeric: tabular-nums; }
+.chip--date {
+  background: var(--chip-tint);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
 
 /* ---------- news ---------- */
 .news li {
@@ -184,7 +189,9 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 }
 .pub:last-child { border-bottom: 0; }
 
-.pub__badge { color: var(--text); }
+.pub__badge { background: var(--accent-tint); color: var(--accent); }
+.pub__badge--journals { background: var(--journal-tint); color: var(--journal); }
+.pub__badge--workshops { background: var(--workshop-tint); color: var(--workshop); }
 
 .pub__title { display: block; color: var(--text); font-weight: 600; line-height: 1.4; text-wrap: pretty; }
 .pub__title:hover { color: var(--accent); }
@@ -202,16 +209,16 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   padding: 10px 0;
 }
 .exp__logo {
-  justify-self: start;       /* same left edge as the labels above */
+  justify-self: center;      /* same center line as the chips above */
   width: 100px;
   height: 48px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
   background: var(--logo-bg);
   border-radius: 6px;
   padding: var(--logo-pad);
 }
-.exp__logo--compact { padding: 8px 36px 8px 0; }          /* solid marks read heavier than wordmarks */
+.exp__logo--compact { padding: 8px 18px; }          /* solid marks read heavier than wordmarks */
 .exp__body, .exp__dates { align-self: baseline; }   /* date sits on the org line */
 .exp__org { font-weight: 600; }
 .exp__role { color: var(--muted); font-size: 0.9375rem; }
@@ -267,7 +274,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 
   .exp__item { grid-template-columns: 76px 1fr; column-gap: 12px; row-gap: 0; }   /* same column as the news chips */
   .exp__logo { width: 76px; height: 36px; }
-  .exp__logo--compact { padding: 5px 26px 5px 0; }
+  .exp__logo--compact { padding: 5px 13px; }
   .exp__body { align-self: center; }
   .exp__dates { grid-column: 2; margin-top: 2px; align-self: start; }
 }
