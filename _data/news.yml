@@ -1,7 +1,3 @@
-- date: "2026.04"
-  text: 'I developed <a href="https://github.com/jianpengyao/xylocopa">Xylocopa</a>, a visual orchestrator for coding agents.'
-  pinned: true
-
 - date: "2026.12"
   text: 'I passed my qualifying exam and became a Ph.D. candidate!'
 
@@ -16,6 +12,9 @@
 
 - date: "2026.05"
   text: 'I will join Google as a Student Researcher this summer!'
+
+- date: "2026.04"
+  text: 'I developed <a href="https://github.com/jianpengyao/xylocopa">Xylocopa</a>, a visual orchestrator for coding agents.'
 
 - date: "2026.01"
   text: '<a href="https://comm-cp.github.io/">One paper</a> is accepted by ICRA 2026.'
