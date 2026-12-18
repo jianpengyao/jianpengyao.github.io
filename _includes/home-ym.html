@@ -1,0 +1,5 @@
+{%- comment -%} Turns "2026.12" into "Dec 2026" for the home page date chips. {%- endcomment -%}
+{%- assign _p = include.ym | split: '.' -%}
+{%- assign _months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: ',' -%}
+{%- assign _m = _p[1] | plus: 0 | minus: 1 -%}
+{{- _months[_m] }} {{ _p[0] -}}
