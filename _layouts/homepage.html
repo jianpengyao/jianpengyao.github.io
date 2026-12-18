@@ -139,7 +139,7 @@
       <li>
         <span class="chip chip--date">{{ sv.role }}</span>
         <div>
-          {% for l in sv.lines %}<div class="plain__title"><span class="svc__label">{{ l.label }}:</span> {{ l.venues }}</div>{% endfor %}
+          {% for l in sv.lines %}<div class="svc__line"><span class="svc__label">{{ l.label }}:</span> {{ l.venues }}</div>{% endfor %}
           {% if sv.note %}<div class="plain__meta">{{ sv.note }}</div>{% endif %}
         </div>
       </li>
