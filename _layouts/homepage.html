@@ -88,7 +88,7 @@
     <ul class="exp">
       {% for e in site.data.experience %}
       <li class="exp__item">
-        <img class="exp__logo" src="{{ e.logo | relative_url }}" width="100" height="48" loading="lazy" decoding="async" alt="">
+        <img class="exp__logo{% if e.logo_compact %} exp__logo--compact{% endif %}" src="{{ e.logo | relative_url }}" width="100" height="48" loading="lazy" decoding="async" alt="">
         <div class="exp__body">
           <div class="exp__org">{{ e.org }}</div>
           <div class="exp__role">{{ e.role }}</div>

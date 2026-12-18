@@ -7,7 +7,7 @@
 - org: "Google LLC"
   role: "Student Researcher"
   dates: "Jun 2026 – Sep 2026"
-  logo: /images/logos/google_logo.png
+  logo: /images/logos/google_logo.svg
 
 - org: "King Abdullah University of Science and Technology"
   role: "Research Intern (Remote)"
@@ -22,4 +22,5 @@
 - org: "Huazhong University of Science and Technology"
   role: "Graduate Research Assistant"
   dates: "Sep 2019 – Jun 2022"
-  logo: /images/logos/hust_calligraphy.svg
+  logo: /images/logos/hust_flag.svg
+  logo_compact: true   # solid mark: drawn a bit smaller to match the wordmarks

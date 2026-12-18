@@ -217,6 +217,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   border-radius: 6px;
   padding: var(--logo-pad);
 }
+.exp__logo--compact { padding: 8px 18px; }          /* solid marks read heavier than wordmarks */
 .exp__body, .exp__dates { align-self: baseline; }   /* date sits on the org line */
 .exp__org { font-weight: 600; }
 .exp__role { color: var(--muted); font-size: 0.9375rem; }
@@ -271,6 +272,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 
   .exp__item { grid-template-columns: 76px 1fr; column-gap: 12px; row-gap: 0; }   /* same column as the news chips */
   .exp__logo { width: 76px; height: 36px; }
+  .exp__logo--compact { padding: 5px 13px; }
   .exp__body { align-self: center; }
   .exp__dates { grid-column: 2; margin-top: 2px; align-self: start; }
 }
