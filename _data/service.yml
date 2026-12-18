@@ -1,0 +1,7 @@
+# Shown in the Service section of the home page (source: CV, Academic Service).
+- role: "Reviewer"
+  lines:
+    - label: "Conferences"
+      venues: "ICRA, CoRL, NeurIPS, ICLR, IROS"
+    - label: "Journals"
+      venues: "IEEE RA-L, IEEE T-RO, TMLR"
