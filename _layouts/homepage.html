@@ -30,7 +30,6 @@
 <main class="wrap" id="top">
 
   <header class="hero">
-    <img class="hero__photo" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}">
     <div class="hero__text">
       <h1 class="hero__name">{{ author.name }}</h1>
       <p class="hero__title">Ph.D. Candidate · {{ author.employer }}</p>
@@ -42,6 +41,7 @@
         {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}">LinkedIn</a>{% endif %}
       </p>
     </div>
+    <img class="hero__photo" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}">
   </header>
 
   <section id="news">
