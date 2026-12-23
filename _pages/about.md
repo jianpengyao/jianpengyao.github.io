@@ -1,6 +1,5 @@
 ---
 permalink: /
-title: "About"
 layout: homepage
 redirect_from: 
   - /about/
