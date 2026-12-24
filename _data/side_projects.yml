@@ -3,5 +3,5 @@
 - title: "Tidier"
   url: https://github.com/jianpengyao/tidier
   image: /images/projects/tidier.jpg
-  video:            # e.g. a YouTube link; leave empty until there is one
+  video: https://youtu.be/WOwrLMhnLK4
   description: "An open-source app for using Claude Code in a more organized way. I use it for all my own work."
