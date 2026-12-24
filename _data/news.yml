@@ -14,7 +14,7 @@
   text: 'I joined Google as a Student Researcher this summer!'
 
 - date: "2026.04"
-  text: 'I developed <a href="https://github.com/jianpengyao/xylocopa">Xylocopa</a>, a visual orchestrator for coding agents.'
+  text: 'I developed <a href="https://github.com/jianpengyao/tidier">Tidier</a>, an open-source app for using Claude Code in a more organized way.'
 
 - date: "2026.01"
   text: '<a href="https://comm-cp.github.io/">One paper</a> is accepted by ICRA 2026.'
