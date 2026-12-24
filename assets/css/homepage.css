@@ -236,6 +236,38 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .svc__line { color: var(--text); }              /* venue lists: regular weight */
 .svc__label { color: var(--muted); }
 
+/* ---------- one more thing (side projects) ---------- */
+.side {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.side__media {
+  position: relative;
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--line);
+}
+.side__media img { display: block; width: 100%; height: auto; }
+.side__media--video::after {        /* play button, only when there is a video */
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(17, 17, 17, 0.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 26px no-repeat;
+  transition: transform 0.15s ease;
+}
+.side__media--video:hover::after { transform: scale(1.08); }
+.side__title { display: inline-block; color: var(--text); font-size: 1.15rem; font-weight: 600; }
+.side__title:hover { color: var(--accent); }
+.side__desc { margin: 6px 0 8px; color: var(--muted); }
+.side__links { margin: 0; display: flex; gap: 16px; font-weight: 500; }
+
 /* ---------- footer ---------- */
 .footer {
   margin-top: var(--section-gap);
@@ -272,6 +304,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 
   .pub { grid-template-columns: 1fr; gap: 6px; }
   .pub__badge { justify-self: start; }
+
+  .side { grid-template-columns: 1fr; gap: 14px; }
 
   .exp__item { grid-template-columns: 76px 1fr; column-gap: 12px; row-gap: 0; }   /* same column as the news chips */
   .exp__logo { width: 76px; height: 36px; }

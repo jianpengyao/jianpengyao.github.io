@@ -148,6 +148,23 @@
     </ul>
   </section>
 
+  <section id="more">
+    <h2>One More Thing</h2>
+    {% for sp in site.data.side_projects %}
+    {% assign sp_target = sp.video | default: sp.url %}
+    <div class="side">
+      <a class="side__media{% if sp.video %} side__media--video{% endif %}" href="{{ sp_target }}" aria-label="{{ sp.title }}{% if sp.video %} video{% endif %}">
+        <img src="{{ sp.image | relative_url }}" alt="{{ sp.title }}" loading="lazy" decoding="async">
+      </a>
+      <div class="side__body">
+        <a class="side__title" href="{{ sp.url }}">{{ sp.title }}</a>
+        <p class="side__desc">{{ sp.description }}</p>
+        <p class="side__links"><a href="{{ sp.url }}">GitHub</a>{% if sp.video %}<a href="{{ sp.video }}">Video</a>{% endif %}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+
 </main>
 
 <footer class="wrap">

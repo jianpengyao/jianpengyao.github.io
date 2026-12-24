@@ -1,0 +1,7 @@
+# "One More Thing" section at the end of the home page.
+# image: card picture; video: where clicking the picture goes (falls back to url).
+- title: "Tidier"
+  url: https://github.com/jianpengyao/tidier
+  image: /images/projects/tidier.png
+  video:            # e.g. a YouTube link; leave empty until there is one
+  description: "An open-source app for using Claude Code in a more organized way. I use it for all my own work."
