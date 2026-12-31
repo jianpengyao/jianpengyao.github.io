@@ -227,6 +227,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 /* ---------- education: degree lines with right-aligned dates ---------- */
 .edu__item { grid-template-columns: var(--col) 1fr; }
 .edu__item .exp__body { align-self: center; }
+.edu__item .exp__logo { height: 56px; }      /* round seals read smaller than wordmarks */
 .edu__degree { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 
 /* ---------- talks / teaching ---------- */
@@ -318,6 +319,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .exp__body { align-self: center; }
   .exp__dates { grid-column: 2; margin-top: 2px; align-self: start; }
   .edu__item { grid-template-columns: 76px 1fr; }
+  .edu__item .exp__logo { height: 48px; }
   .edu__degree { display: block; }
   .edu__degree .exp__dates { display: block; margin-top: 0; }
 }
