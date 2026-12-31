@@ -1,0 +1,17 @@
+# Shown in the Education section of the home page (source: CV).
+- school: "University of California, Riverside"
+  logo: /images/logos/ucr_logo.svg
+  degrees:
+    - name: "Ph.D. in Electrical Engineering"
+      dates: "Mar 2024 – Present"
+    - name: "M.S. in Electrical Engineering"
+      dates: "Mar 2024 – Sep 2026"
+
+- school: "Huazhong University of Science and Technology"
+  logo: /images/logos/hust_flag.svg
+  logo_compact: true
+  degrees:
+    - name: "M.Eng. in Electrical Engineering"
+      dates: "Sep 2019 – Jun 2022"
+    - name: "B.Eng. in Electrical Engineering and Automation"
+      dates: "Sep 2015 – Jun 2019"

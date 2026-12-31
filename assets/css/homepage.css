@@ -224,6 +224,11 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .exp__role { color: var(--muted); font-size: 0.9375rem; }
 .exp__dates { color: var(--faint); font-size: 0.875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
+/* ---------- education: degree lines with right-aligned dates ---------- */
+.edu__item { grid-template-columns: var(--col) 1fr; }
+.edu__item .exp__body { align-self: center; }
+.edu__degree { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+
 /* ---------- talks / teaching ---------- */
 .plain li {
   display: grid;
@@ -312,6 +317,9 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .exp__logo--compact { padding: 5px 13px; }
   .exp__body { align-self: center; }
   .exp__dates { grid-column: 2; margin-top: 2px; align-self: start; }
+  .edu__item { grid-template-columns: 76px 1fr; }
+  .edu__degree { display: block; }
+  .edu__degree .exp__dates { display: block; margin-top: 0; }
 }
 
 @media (max-width: 480px) {

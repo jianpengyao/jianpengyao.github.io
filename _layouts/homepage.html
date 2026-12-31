@@ -99,6 +99,23 @@
     </ul>
   </section>
 
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="exp">
+      {% for ed in site.data.education %}
+      <li class="exp__item edu__item">
+        <img class="exp__logo{% if ed.logo_compact %} exp__logo--compact{% endif %}" src="{{ ed.logo | relative_url }}" width="100" height="48" loading="lazy" decoding="async" alt="">
+        <div class="exp__body">
+          <div class="exp__org">{{ ed.school }}</div>
+          {% for dg in ed.degrees %}
+          <div class="edu__degree"><span class="exp__role">{{ dg.name }}</span><span class="exp__dates">{{ dg.dates }}</span></div>
+          {% endfor %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
   <section id="talks">
     <h2>Talks</h2>
     <ul class="plain">
