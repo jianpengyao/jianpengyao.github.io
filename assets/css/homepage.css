@@ -221,6 +221,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .exp__logo--compact { padding: 8px 18px; }          /* solid marks read heavier than wordmarks */
 .exp__body, .exp__dates { align-self: baseline; }   /* date sits on the org line */
 .exp__org { font-weight: 600; }
+.exp__now { font-weight: 400; color: var(--muted); white-space: nowrap; }
 .exp__role { color: var(--muted); font-size: 0.9375rem; }
 .exp__dates { color: var(--faint); font-size: 0.875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 

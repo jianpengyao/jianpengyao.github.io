@@ -15,9 +15,10 @@
   logo: /images/logos/kaust_symbol.svg
 
 - org: "Cowarobot Co., Ltd."
+  org_now: "COOWA"   # company renamed; keep the name it had then
   role: "Algorithm Engineer"
   dates: "Jun 2022 – Jun 2023"
-  logo: /images/logos/cowarobot.png
+  logo: /images/logos/coowa_mark.svg
 
 - org: "Huazhong University of Science and Technology"
   role: "Graduate Research Assistant"

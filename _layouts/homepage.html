@@ -90,7 +90,7 @@
       <li class="exp__item">
         <img class="exp__logo{% if e.logo_compact %} exp__logo--compact{% endif %}" src="{{ e.logo | relative_url }}" width="100" height="48" loading="lazy" decoding="async" alt="">
         <div class="exp__body">
-          <div class="exp__org">{{ e.org }}</div>
+          <div class="exp__org">{{ e.org }}{% if e.org_now %} <span class="exp__now">(now {{ e.org_now }})</span>{% endif %}</div>
           <div class="exp__role">{{ e.role }}</div>
         </div>
         <div class="exp__dates">{{ e.dates }}</div>
