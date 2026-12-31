@@ -292,6 +292,12 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .hero__org { display: block; }
 }
 
+/* ---------- nav: 7 links leave no room for the name below ~780px ---------- */
+@media (max-width: 780px) {
+  .topnav__name { display: none; }
+  .topnav__links { flex: 1; min-width: 0; justify-content: space-between; }
+}
+
 /* ---------- phones ---------- */
 @media (max-width: 640px) {
   .topnav__name { display: none; }
@@ -323,15 +329,19 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .edu__degree .exp__dates { display: block; margin-top: 0; }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 560px) {
   .nav-long { display: none; }
   .nav-short { display: inline; }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 412px) {
   .topnav__links { font-size: 0.8125rem; gap: 8px; }
 }
 
 @media (max-width: 370px) {
-  .topnav__links { gap: 6px; }               /* below ~340px the row scrolls in place */
+  .topnav__links { gap: 6px; }
+}
+
+@media (max-width: 350px) {
+  .topnav__links { font-size: 0.78rem; gap: 5px; }   /* below ~330px the row scrolls in place */
 }
