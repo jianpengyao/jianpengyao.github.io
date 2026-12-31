@@ -1,6 +1,6 @@
 # Shown in the Education section of the home page (source: CV).
 - school: "University of California, Riverside"
-  logo: /images/logos/ucr_seal.png
+  logo: /images/logos/ucr_seal.svg
   degrees:
     - name: "Ph.D. in Electrical Engineering"
       dates: "Mar 2024 – Present"
