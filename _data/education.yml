@@ -1,4 +1,4 @@
-# Shown in the Education section of the home page (matches the verified LinkedIn entries).
+# Shown in the Education section of the home page. Majors as on the official HUST degree certificates.
 - school: "University of California, Riverside"
   logo: /images/logos/ucr_monogram.svg
   degrees:
@@ -12,5 +12,5 @@
   degrees:
     - name: "M.Eng. in Electrical Engineering"
       dates: "Sep 2019 – Jun 2022"
-    - name: "B.Eng. in Electrical Engineering"
+    - name: "B.Eng. in Electrical Engineering and Automation"
       dates: "Sep 2015 – Jun 2019"
